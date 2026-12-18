@@ -1,0 +1,39 @@
+.provider-availability {
+  padding: var(--space-lg);
+}
+
+.page-header h1 {
+  font-size: 1.6rem;
+  margin: 0 0 0.25rem;
+}
+
+.page-subtitle {
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-lg);
+}
+
+.availability-message {
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+.availability-error {
+  color: var(--color-danger);
+}
+
+.availability-summary-banner {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  color: var(--color-primary);
+  padding: var(--space-sm) var(--space-md);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-md);
+}
+
+.availability-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}

@@ -1,0 +1,343 @@
+.provider-dashboard {
+  padding: var(--space-lg);
+}
+
+.dashboard-header {
+  margin-bottom: var(--space-lg);
+}
+
+.dashboard-header h1 {
+  font-size: 1.6rem;
+  margin: 0 0 0.25rem;
+}
+
+.dashboard-subtitle {
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.dashboard-message {
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.dashboard-error {
+  color: var(--color-danger);
+}
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-icon .icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.stat-icon-primary { 
+  background: #eef2ff; 
+  color: var(--color-primary); 
+}
+
+.stat-icon-warning { 
+  background: var(--color-warning-bg); 
+  color: var(--color-warning); 
+}
+
+.stat-icon-info { 
+  background: var(--color-info-bg); 
+  color: var(--color-info); 
+}
+
+.stat-icon-success { 
+  background: var(--color-success-bg); 
+  color: var(--color-success); 
+}
+
+.stat-label {
+  margin: 0 0 0.2rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.stat-value {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* Generic section card */
+.section-card {
+  padding: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.section-title {
+  font-size: 1.05rem;
+  margin: 0 0 var(--space-sm);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.section-link {
+  font-size: 0.85rem;
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.empty-text {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.btn-quick {
+  padding: 0.6rem 1.1rem;
+}
+
+.btn-quick-primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+.btn-quick-primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn-quick-secondary {
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.btn-quick-secondary:hover {
+  background: #eef2ff;
+  border-color: var(--color-primary);
+}
+
+/* Two-column layout for Recent Bookings + Chart */
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+/* Recent Bookings list */
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.recent-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.recent-item:last-child {
+  border-bottom: none;
+}
+
+.recent-name {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.recent-meta {
+  margin: 0.15rem 0 0;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.status-pill {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-pill-pending { 
+  background: var(--color-warning-bg); 
+  color: var(--color-warning); 
+}
+
+.status-pill-accepted { 
+  background: var(--color-info-bg); 
+  color: var(--color-info); 
+}
+
+.status-pill-completed { 
+  background: var(--color-success-bg); 
+  color: var(--color-success); 
+}
+
+.status-pill-rejected { 
+  background: var(--color-danger-bg); 
+  color: var(--color-danger); 
+}
+
+/* Bar chart */
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 24px;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.bar-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-transform: capitalize;
+}
+
+.bar-track {
+  background: var(--color-bg);
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.bar-count {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Active Services list */
+.service-item-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.service-item-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius);
+  background: #eef2ff;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.service-item-icon .icon {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.recent-price {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+/* Availability summary */
+.availability-summary-text {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-sm);
+}
+
+.availability-chip-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.day-chip {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+.day-chip-on {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.day-chip-off {
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+/* Responsive dashboard */
+@media (max-width: 600px) {
+  .dashboard-header h1 {
+    font-size: 1.3rem;
+  }
+
+  .dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-actions .btn-quick {
+    flex: 1 1 100%;
+  }
+
+  .recent-item {
+    gap: var(--space-sm);
+  }
+}
